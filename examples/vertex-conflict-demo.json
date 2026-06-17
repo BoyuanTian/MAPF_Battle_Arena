@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "Vertex Conflict Demo",
+  "description": "Two shortest paths arrive at the center cell on the same timestep under Independent A*.",
+  "grid": { "rows": 20, "cols": 20 },
+  "obstacles": [],
+  "agents": [
+    {
+      "id": "agent-1",
+      "name": "Agent 1",
+      "color": "#2563eb",
+      "start": { "row": 9, "col": 6 },
+      "goal": { "row": 9, "col": 12 }
+    },
+    {
+      "id": "agent-2",
+      "name": "Agent 2",
+      "color": "#dc2626",
+      "start": { "row": 6, "col": 9 },
+      "goal": { "row": 12, "col": 9 }
+    }
+  ]
+}

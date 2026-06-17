@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "Empty Swap",
+  "description": "Two agents swap adjacent cells in open space, producing a crisp edge conflict under Independent A*.",
+  "grid": { "rows": 20, "cols": 20 },
+  "obstacles": [],
+  "agents": [
+    {
+      "id": "agent-1",
+      "name": "Agent 1",
+      "color": "#2563eb",
+      "start": { "row": 9, "col": 8 },
+      "goal": { "row": 9, "col": 9 }
+    },
+    {
+      "id": "agent-2",
+      "name": "Agent 2",
+      "color": "#dc2626",
+      "start": { "row": 9, "col": 9 },
+      "goal": { "row": 9, "col": 8 }
+    }
+  ]
+}

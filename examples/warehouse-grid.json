@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "name": "Warehouse Grid",
+  "description": "Shelf-like obstacle aisles with four agents crossing through warehouse lanes.",
+  "grid": { "rows": 20, "cols": 20 },
+  "obstacles": [
+    { "row": 2, "col": 3 }, { "row": 3, "col": 3 }, { "row": 4, "col": 3 }, { "row": 6, "col": 3 }, { "row": 7, "col": 3 }, { "row": 8, "col": 3 }, { "row": 9, "col": 3 }, { "row": 11, "col": 3 }, { "row": 12, "col": 3 }, { "row": 13, "col": 3 }, { "row": 14, "col": 3 }, { "row": 16, "col": 3 }, { "row": 17, "col": 3 },
+    { "row": 2, "col": 4 }, { "row": 3, "col": 4 }, { "row": 4, "col": 4 }, { "row": 6, "col": 4 }, { "row": 7, "col": 4 }, { "row": 8, "col": 4 }, { "row": 9, "col": 4 }, { "row": 11, "col": 4 }, { "row": 12, "col": 4 }, { "row": 13, "col": 4 }, { "row": 14, "col": 4 }, { "row": 16, "col": 4 }, { "row": 17, "col": 4 },
+    { "row": 2, "col": 8 }, { "row": 3, "col": 8 }, { "row": 4, "col": 8 }, { "row": 6, "col": 8 }, { "row": 7, "col": 8 }, { "row": 8, "col": 8 }, { "row": 9, "col": 8 }, { "row": 11, "col": 8 }, { "row": 12, "col": 8 }, { "row": 13, "col": 8 }, { "row": 14, "col": 8 }, { "row": 16, "col": 8 }, { "row": 17, "col": 8 },
+    { "row": 2, "col": 9 }, { "row": 3, "col": 9 }, { "row": 4, "col": 9 }, { "row": 6, "col": 9 }, { "row": 7, "col": 9 }, { "row": 8, "col": 9 }, { "row": 9, "col": 9 }, { "row": 11, "col": 9 }, { "row": 12, "col": 9 }, { "row": 13, "col": 9 }, { "row": 14, "col": 9 }, { "row": 16, "col": 9 }, { "row": 17, "col": 9 },
+    { "row": 2, "col": 13 }, { "row": 3, "col": 13 }, { "row": 4, "col": 13 }, { "row": 6, "col": 13 }, { "row": 7, "col": 13 }, { "row": 8, "col": 13 }, { "row": 9, "col": 13 }, { "row": 11, "col": 13 }, { "row": 12, "col": 13 }, { "row": 13, "col": 13 }, { "row": 14, "col": 13 }, { "row": 16, "col": 13 }, { "row": 17, "col": 13 },
+    { "row": 2, "col": 14 }, { "row": 3, "col": 14 }, { "row": 4, "col": 14 }, { "row": 6, "col": 14 }, { "row": 7, "col": 14 }, { "row": 8, "col": 14 }, { "row": 9, "col": 14 }, { "row": 11, "col": 14 }, { "row": 12, "col": 14 }, { "row": 13, "col": 14 }, { "row": 14, "col": 14 }, { "row": 16, "col": 14 }, { "row": 17, "col": 14 }
+  ],
+  "agents": [
+    {
+      "id": "agent-1",
+      "name": "Agent 1",
+      "color": "#2563eb",
+      "start": { "row": 1, "col": 1 },
+      "goal": { "row": 18, "col": 18 }
+    },
+    {
+      "id": "agent-2",
+      "name": "Agent 2",
+      "color": "#dc2626",
+      "start": { "row": 18, "col": 1 },
+      "goal": { "row": 1, "col": 18 }
+    },
+    {
+      "id": "agent-3",
+      "name": "Agent 3",
+      "color": "#16a34a",
+      "start": { "row": 4, "col": 6 },
+      "goal": { "row": 16, "col": 12 }
+    },
+    {
+      "id": "agent-4",
+      "name": "Agent 4",
+      "color": "#9333ea",
+      "start": { "row": 16, "col": 17 },
+      "goal": { "row": 3, "col": 2 }
+    }
+  ]
+}
